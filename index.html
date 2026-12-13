@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduConnect | Learn Without Limits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">EduConnect<span>.</span></h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#register" class="nav-btn">Join Now</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">WELCOME TO EDUCONNECT</p>
+        <h1>Learn New Skills.<br>Build Your Future.</h1>
+        <p>Explore quality courses and learn from anywhere, anytime.</p>
+        <a href="#courses" class="primary-btn">Explore Courses</a>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800"
+             alt="Students learning together">
+    </div>
+</section>
+
+<section class="courses" id="courses">
+    <div class="section-heading">
+        <p>OUR LEARNING PROGRAMS</p>
+        <h2>Explore Popular Courses</h2>
+    </div>
+
+    <input type="text" id="searchInput"
+           placeholder="Search for a course...">
+
+    <div class="filters">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Programming">Programming</button>
+        <button class="filter-btn" data-category="Design">Design</button>
+        <button class="filter-btn" data-category="Business">Business</button>
+    </div>
+
+    <div class="course-grid" id="courseGrid">
+
+        <div class="course-card" data-category="Programming">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Web development">
+            <div class="course-info">
+                <span>Programming</span>
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and JavaScript from basics.</p>
+                <div class="course-footer">
+                    <strong>Beginner</strong>
+                    <button onclick="enroll('Web Development')">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-card" data-category="Programming">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600" alt="Python programming">
+            <div class="course-info">
+                <span>Programming</span>
+                <h3>Python Programming</h3>
+                <p>Understand Python and develop practical skills.</p>
+                <div class="course-footer">
+                    <strong>Beginner</strong>
+                    <button onclick="enroll('Python Programming')">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-card" data-category="Design">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600" alt="UI UX design">
+            <div class="course-info">
+                <span>Design</span>
+                <h3>UI/UX Design</h3>
+                <p>Create beautiful and user-friendly interfaces.</p>
+                <div class="course-footer">
+                    <strong>Intermediate</strong>
+                    <button onclick="enroll('UI/UX Design')">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-card" data-category="Business">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="Digital marketing">
+            <div class="course-info">
+                <span>Business</span>
+                <h3>Digital Marketing</h3>
+                <p>Learn online marketing and business strategies.</p>
+                <div class="course-footer">
+                    <strong>Beginner</strong>
+                    <button onclick="enroll('Digital Marketing')">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-card" data-category="Programming">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600" alt="Java programming">
+            <div class="course-info">
+                <span>Programming</span>
+                <h3>Java Programming</h3>
+                <p>Master Java concepts and object-oriented programming.</p>
+                <div class="course-footer">
+                    <strong>Intermediate</strong>
+                    <button onclick="enroll('Java Programming')">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-card" data-category="Design">
+            <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600" alt="Graphic design">
+            <div class="course-info">
+                <span>Design</span>
+                <h3>Graphic Design</h3>
+                <p>Develop creative skills using design principles.</p>
+                <div class="course-footer">
+                    <strong>Beginner</strong>
+                    <button onclick="enroll('Graphic Design')">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <p id="noResults" hidden>No courses found. Try another search.</p>
+</section>
+
+<section class="about" id="about">
+    <div>
+        <p class="tagline">ABOUT EDUCONNECT</p>
+        <h2>Education Made Simple and Accessible</h2>
+        <p>EduConnect is an online learning platform designed to help
+        students discover new skills, explore learning opportunities
+        and grow professionally.</p>
+    </div>
+    <div class="about-stats">
+        <div><h3>50+</h3><p>Learning Topics</p></div>
+        <div><h3>100%</h3><p>Flexible Learning</p></div>
+    </div>
+</section>
+
+<section class="register" id="register">
+    <h2>Start Your Learning Journey</h2>
+    <p>Register now and take your first step towards success.</p>
+
+    <form id="registrationForm">
+        <input type="text" id="studentName" placeholder="Your Name" required>
+        <input type="email" id="studentEmail" placeholder="Your Email" required>
+        <select id="studentCourse" required>
+            <option value="">Select a Course</option>
+            <option>Web Development</option>
+            <option>Python Programming</option>
+            <option>UI/UX Design</option>
+            <option>Digital Marketing</option>
+            <option>Java Programming</option>
+            <option>Graphic Design</option>
+        </select>
+        <button type="submit">Register Now</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<footer id="contact">
+    <h2>EduConnect.</h2>
+    <p>Learn Today. Lead Tomorrow.</p>
+    <p>Contact: hello@educonnect.com</p>
+    <p>© 2026 EduConnect. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
